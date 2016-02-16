@@ -1,0 +1,1 @@
+Unit testing follows the Eclipse refactoring framework unit test infrastructure. Input and output source code is located in the `resources` directory in the test project.
